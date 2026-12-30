@@ -1,0 +1,6 @@
+fastapi[standard]
+scikit-learn==1.10.0
+joblib
+numpy
+pandas
+matplotlib
